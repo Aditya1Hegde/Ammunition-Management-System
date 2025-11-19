@@ -96,13 +96,13 @@ http://localhost:3000
 2. Backend: <img width="1306" height="140" alt="WorkingApi" src="https://github.com/user-attachments/assets/1bc62b21-2672-458c-885c-c1991c7f8e4b" />
 
 📌 Future Work
--Integrate real IoT sensors (temperature, shock, GPS)
--Add role-based access (Factory/Depot/Field/Auditor)
--Offline-first military mesh networking
--AI-based predictive maintenance
--Automated reporting & audit dashboards
--Mapbox/Leaflet real geolocation visualization
--Real chaincode queries instead of mock data
+- Integrate real IoT sensors (temperature, shock, GPS)
+- Add role-based access (Factory/Depot/Field/Auditor)
+- Offline-first military mesh networking
+- AI-based predictive maintenance
+- Automated reporting & audit dashboards
+- Mapbox/Leaflet real geolocation visualization
+- Real chaincode queries instead of mock data
 
 
 

@@ -1,0 +1,218 @@
+body {
+  background: #f8fafc;
+  color: #1e293b;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.dashboard-header p {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.header-stats {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.header-stats div {
+  text-align: right;
+}
+
+.header-stats span {
+  display: block;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.header-stats strong {
+  font-size: 1.3rem;
+}
+
+.dashboard-main {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 0.8fr;
+  gap: 1.5rem;
+}
+
+.section-box {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.bases-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.base-button {
+  background: #f1f5f9;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.base-button:hover {
+  background: #e2e8f0;
+}
+
+.base-button.selected {
+  border: 2px solid #3b82f6;
+  background: #e0f2fe;
+}
+
+.map-placeholder {
+  background: linear-gradient(145deg, #f8fafc, #fff);
+  height: 150px;
+  border-radius: 10px;
+  color: #94a3b8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.stats-grid {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.stat-card {
+  flex: 1;
+  background: #f8fafc;
+  border-radius: 10px;
+  text-align: center;
+  padding: 1rem;
+}
+
+.stat-card.alert {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.base-details {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.chart-placeholder {
+  height: 60px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  text-align: center;
+  line-height: 60px;
+  color: #64748b;
+  margin-top: 1rem;
+}
+
+.batch-card {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.batch-card button {
+  background: #f1f5f9;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+}
+
+.batch-card button:hover {
+  background: #e2e8f0;
+}
+
+.badge {
+  padding: 0.3rem 0.6rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.badge.green {
+  background: #22c55e;
+}
+
+.badge.indepot {
+  background: #3b82f6;
+}
+
+.badge.certified {
+  background: #16a34a;
+}
+
+.badge.transferred {
+  background: #eab308;
+  color: black;
+}
+
+.section-box button {
+  width: 100%;
+  margin-top: 0.5rem;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.blue-btn {
+  background: #3b82f6;
+}
+
+.green-btn {
+  background: #16a34a;
+}
+
+.yellow-btn {
+  background: #eab308;
+  color: black;
+}
+
+.alert-box {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
